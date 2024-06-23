@@ -1,0 +1,18 @@
+## Global cloud properties
+You can add or remove all your in your properties in the global `config.json` in the main folder of the cloudsystem.
+
+**Prompt property** 
+> Set the input prefix in our cloud console. Option type is a simple text.
+```json
+"properties": {
+   "prompt": "YOUR CUSTOM PREFIX"	  
+}
+```
+
+**Proxy port range property** 
+> The detection range of proxy ports. Option type is a number.
+```json
+"properties": {
+   "proxy-port-range": 67780	  
+}
+```
