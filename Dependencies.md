@@ -24,7 +24,7 @@ Maven
 ```xml
 <dependency>
   <groupId>dev.httpmarco.polocloud</groupId>
-  <artifactId>api</artifactId> <!-- You can also use: 
+  <artifactId>api</artifactId> <!-- You can also use: instance, plugin, runner, base -->
   <version>1.0.8-SNAPSHOT</version>
 </dependency>
 ```
