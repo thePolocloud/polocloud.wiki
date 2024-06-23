@@ -16,3 +16,11 @@ You can add or remove all your in your properties in the global `config.json` in
    "proxy-port-range": 67780	  
 }
 ```
+
+**Server port range property** 
+> The detection range of server ports. Option type is a number.
+```json
+"properties": {
+   "server-port-range": 25565
+}
+```
