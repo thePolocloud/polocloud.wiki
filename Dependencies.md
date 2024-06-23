@@ -29,3 +29,13 @@ Maven
 </dependency>
 ```
 
+Gradle
+```groovy
+implementation 'dev.httpmarco.polocloud:api:1.0.8-SNAPSHOT'
+```
+
+Gradle Kotlin DSL
+```kotlin
+implementation("dev.httpmarco.polocloud:api:1.0.8-SNAPSHOT")
+```
+
