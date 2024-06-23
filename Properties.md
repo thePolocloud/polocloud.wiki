@@ -24,3 +24,11 @@ You can add or remove all your in your properties in the global `config.json` in
    "server-port-range": 25565
 }
 ```
+
+**Maximum queue size property** 
+> The the limit of parallel starting services. Option type is a number.
+```json
+"properties": {
+   "maxQueueSize": 3
+}
+```
