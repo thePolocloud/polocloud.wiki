@@ -40,3 +40,8 @@ You can add or remove all your in your properties in the global `config.json` in
 "maxOnlineServices": "10"
 ```
 
+**Fallback property** 
+> Mark all group services as a fallback server.
+```json
+"fallback": "true"
+```
