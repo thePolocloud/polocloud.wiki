@@ -51,3 +51,9 @@ You can add or remove all your in your properties in the global `config.json` in
 ```json
 "maintenance": "true"
 ```
+
+**Debug mode property** 
+> Debug error informations in the main folder of the node.
+```json
+"debuMode": "true"
+```
