@@ -34,3 +34,9 @@ You can add or remove all your in your properties in the global `config.json` in
 "static": "true"
 ```
 
+**Maximal online service property** 
+> Set the limit of online services
+```json
+"maxOnlineServices": "10"
+```
+
