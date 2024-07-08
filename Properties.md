@@ -32,3 +32,14 @@ You can add or remove all your in your properties in the global `config.json` in
    "maxQueueSize": 3
 }
 ```
+
+
+## Group properties
+
+**Static property** 
+> Set the server as a static service. Files cannot be deleted after shutdown.
+```json
+"properties": {
+   "static": "true"	  
+}
+```
