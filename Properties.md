@@ -45,3 +45,9 @@ You can add or remove all your in your properties in the global `config.json` in
 ```json
 "fallback": "true"
 ```
+
+**Maintenance property** 
+> Mark all group services as a server with maintenance.
+```json
+"maintenance": "true"
+```
