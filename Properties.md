@@ -39,6 +39,6 @@ You can add or remove all your in your properties in the global `config.json` in
 **Static property** 
 > Set the server as a static service. Files cannot be deleted after shutdown.
 ```json
-"static": "true"
+"static": "true" //Set the server as a static service. Files cannot be deleted after shutdown.
 ```
 
