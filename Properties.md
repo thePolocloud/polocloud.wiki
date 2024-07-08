@@ -55,5 +55,5 @@ You can add or remove all your in your properties in the global `config.json` in
 **Debug mode property** 
 > Debug error informations in the main folder of the node.
 ```json
-"debuMode": "true"
+"debugMode": "true"
 ```
