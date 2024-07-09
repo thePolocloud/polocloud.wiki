@@ -19,6 +19,12 @@ You can add or remove all your in your properties in the global `config.json` in
 "server-port-range": "25565"
 ```
 
+**Node port property** 
+> Set the port of node communication. Default: `8192`
+```json
+"nodePort": "9999"
+```
+
 **Maximum queue size property** 
 > The the limit of parallel starting services. Option type is a number.
 ```json
